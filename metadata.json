@@ -1,0 +1,6 @@
+{
+  "name": "Furniture Marketplace",
+  "description": "Multi-Vendor Marketplace Foundation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
